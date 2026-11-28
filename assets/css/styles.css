@@ -632,6 +632,13 @@ section { padding-block: clamp(3rem, 7vw, 5.5rem); }
   background: var(--bg-inset);
   border-bottom: 1px solid var(--border);
 }
+/* Light architecture diagrams are matted inside a dark frame so they don't
+   glare against the dark cards. Only real <img> covers, not the themed divs. */
+img.deck__image {
+  object-fit: contain;
+  padding: 0.9rem;
+  filter: brightness(0.95) saturate(0.96);
+}
 .deck__image--empty {
   background:
     linear-gradient(135deg, rgba(34, 211, 238, 0.04) 0%, transparent 60%),
