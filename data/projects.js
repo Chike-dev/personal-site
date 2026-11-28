@@ -33,38 +33,29 @@ window.PROJECTS = [
   },
   {
     number: "003",
-    title: "In Planning…",
-    description: "",
-    tags: [],
+    title: "Hydroficient — IoT Security Hardening",
+    description: "End-to-end defense of a hotel's IoT water-monitoring network. Builds an MQTT sensor pipeline, then layers TLS encryption, mTLS device identity, HMAC replay protection, a live attack dashboard, and ML anomaly detection — each defense proven against the attack it stops.",
+    tags: ["IoT", "MQTT", "TLS / mTLS", "Python", "ML", "Security"],
     image: null,
-    github: null,
+    github: "https://github.com/Chike-dev/hydroficient-iot-security",
     live: null
   },
   {
     number: "004",
-    title: "In Planning…",
-    description: "",
-    tags: [],
-    image: null,
-    github: null,
+    title: "Highly Available Web App on AWS",
+    description: "Fault-tolerant, auto-scaling web tier across multiple availability zones. VPC with public and private subnets, an Application Load Balancer, EC2 Auto Scaling, and CloudWatch + SNS alerting — with a full write-up and redacted build evidence.",
+    tags: ["AWS", "VPC", "ALB", "Auto Scaling", "CloudWatch", "SNS"],
+    image: "https://raw.githubusercontent.com/Chike-dev/aws-highly-available-webapp/main/assets/architecture-diagram.png",
+    github: "https://github.com/Chike-dev/aws-highly-available-webapp",
     live: null
   },
   {
     number: "005",
-    title: "In Planning…",
-    description: "",
-    tags: [],
-    image: null,
-    github: null,
-    live: null
-  },
-  {
-    number: "006",
-    title: "In Planning…",
-    description: "",
-    tags: [],
-    image: null,
-    github: null,
+    title: "Secure EC2 NAT Egress on AWS",
+    description: "Outbound-only internet for a private EC2 instance using an AWS NAT Gateway. VPC, public and private subnets, Internet Gateway, Elastic IP, route tables, and a bastion host — proving the private host can reach out while staying unreachable from the internet.",
+    tags: ["AWS", "VPC", "NAT Gateway", "Networking", "Bastion"],
+    image: "https://raw.githubusercontent.com/Chike-dev/aws-secure-ec2-nat-egress/main/assets/nat-gateway-architecture.png",
+    github: "https://github.com/Chike-dev/aws-secure-ec2-nat-egress",
     live: null
   }
 ];

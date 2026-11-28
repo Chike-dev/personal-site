@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="light">
+  <meta name="color-scheme" content="dark">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <title>Chike Okigbo | IT Engineer</title>
   <meta name="description" content="Personal site of Chike Okigbo, an Information Technology Engineer focused on Cloud Computing and Cybersecurity. Projects, labs, and credentials.">
@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
   <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@300,400,500,700,900&display=swap">
 
-  <link rel="stylesheet" href="assets/css/styles.css?v=22">
+  <link rel="stylesheet" href="assets/css/styles.css?v=27">
 </head>
 <body id="top">
   <div data-include="partials/nav.html?v=22"></div>
@@ -40,11 +40,42 @@
         </div>
       </div>
       <div class="hero__grid">
-        <figure class="hero__portrait fade-in delay-1">
-          <img src="images/chike-portrait.jpg?v=3" alt="Chike Okigbo" onerror="this.style.display='none'; this.parentElement.dataset.placeholder='Portrait';">
-        </figure>
+        <div class="hero__aside">
+          <figure class="hero__portrait fade-in delay-1">
+            <img src="images/chike-hero.jpg?v=1" alt="Chike Okigbo" onerror="this.style.display='none'; this.parentElement.dataset.placeholder='Portrait';">
+          </figure>
+          <ul class="hero__creds fade-in delay-2" aria-label="Verified credentials">
+            <li>
+              <a class="hero__cred hero__cred--wide" style="--logo:url('images/certs/csun-mark.svg')"
+                 href="https://www.csun.edu/"
+                 target="_blank" rel="noopener"
+                 title="California State University, Northridge"
+                 aria-label="California State University, Northridge">
+                <img src="images/certs/csun-mark.svg" alt="" aria-hidden="true">
+              </a>
+            </li>
+            <li>
+              <a class="hero__cred" style="--logo:url('images/certs/comptia-secplus.png')"
+                 href="https://www.credly.com/badges/c56cc700-24a5-40ed-8f05-a9e7d9e4b382/public_url"
+                 target="_blank" rel="noopener"
+                 title="CompTIA Security+ — verify on Credly"
+                 aria-label="CompTIA Security+, verify on Credly">
+                <img src="images/certs/comptia-secplus.png" alt="" aria-hidden="true">
+              </a>
+            </li>
+            <li>
+              <a class="hero__cred" style="--logo:url('images/certs/aws-saa.png')"
+                 href="https://www.credly.com/badges/ab85b44f-fbec-4bd4-84ee-a962426bcf77/public_url"
+                 target="_blank" rel="noopener"
+                 title="AWS Certified Solutions Architect — verify on Credly"
+                 aria-label="AWS Certified Solutions Architect, verify on Credly">
+                <img src="images/certs/aws-saa.png" alt="" aria-hidden="true">
+              </a>
+            </li>
+          </ul>
+        </div>
         <div class="hero__text">
-          <h1 class="hero__name fade-in">Hi, Welcome to my Log.</h1>
+          <h1 class="hero__name fade-in">Chike Okigbo &mdash; Portfolio</h1>
           <div class="hero__body">
             <p class="hero__intro fade-in delay-1">
               My name is <strong>Chike Okigbo</strong>. I&rsquo;m an Information Technology Engineer with a special focus in Cloud Computing and Cybersecurity.
@@ -72,7 +103,7 @@
       <h2 class="chapter-heading"><span class="chapter-heading__num">[01]</span>About</h2>
       <div class="about-bio about-bio--summary">
         <p>
-          Born and raised in Jos, Plateau State, Nigeria, now based in Los Angeles, California, USA. Right from a young age, I&rsquo;ve always been a tech enthusiast; I was always the kid who wanted to know what made things click and tick when it came to software, hardware, and people&hellip;lowkey.
+          Born and raised in Jos, Plateau State, Nigeria, now based in Los Angeles, California, USA. Right from a young age, I&rsquo;ve always been a tech enthusiast; I was always the kid who wanted to know what made things click and tick when it came to software, hardware, and people.
         </p>
       </div>
       <div class="view-more view-more--inline">
@@ -105,7 +136,7 @@
       <h2 class="section-heading">Currently</h2>
       <div class="about-bio">
         <p>
-          Currently, I am finishing up the final year of my bachelor&rsquo;s degree, working in a remote cybersecurity externship program, studying for the next certification, and practicing skills by building projects that I find interesting, useful, and fascinating really. Oh yeah, and looking for a Job lol.
+          Currently, I am finishing up the final year of my bachelor&rsquo;s degree, working in a remote cybersecurity externship program, studying for the next certification, and practicing skills by building projects that I find interesting, useful, and fascinating really.
         </p>
       </div>
     </section>
@@ -327,7 +358,7 @@
   <div data-include="partials/footer.html?v=22"></div>
 
   <script src="data/site.js?v=22"></script>
-  <script src="data/projects.js?v=22"></script>
+  <script src="data/projects.js?v=27"></script>
   <script src="data/labs.js?v=22"></script>
   <script src="assets/js/cards.js?v=22"></script>
   <script src="assets/js/includes.js?v=22"></script>
